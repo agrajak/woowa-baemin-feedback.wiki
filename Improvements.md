@@ -2,11 +2,16 @@
 
 ## 개선해야 할 점
 ### 마감 임박 알림
+[마감 알리미](https://www.figma.com/file/kUEkqBMxL7ySYBEJjP4jbD/Untitled?node-id=1%3A12)
+
 - 열심히 메뉴를 고르고 있다가 해당 매장 영업시간이 끝나서 허탕을 치는 경우가 있다.
+- 영업 시간이 5분 미만으로 남을 경우 알림을 띄우고 마감이 다가오고 있음을 알려준다.
+
 ### 리뷰이벤트 명시
+[리뷰 이벤트](https://www.figma.com/file/kUEkqBMxL7ySYBEJjP4jbD/Untitled?node-id=1%3A5)
+
 - 리뷰이벤트의 여부를 한눈에 확인할 수 없어서 리뷰이벤트를 깜빡하고 참여 못할 때가 있다.
-
-
+- 리뷰 이벤트를 주문창에서 물어본다.
 
 ## 새로운 기능
 ### 뿜빠이(가칭)
